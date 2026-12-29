@@ -1,0 +1,35 @@
+﻿# Virtual environments
+.venv/
+.venv_py314_backup/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE and editor
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+
+# Generated output videos
+FaceDetection/output/
+Video Compresser/Output/
+Combined Output/
+
+# Local backup folder
+Smart CCTV Backup/
+# Private face images and CCTV footage
+FaceDetection/known_faces/
+FaceDetection/Input2/
+Video Compresser/Input/
+
+# Local development files
+.agents/
+# Face recognition database
+FaceDetection/face_database.pkl
+
+# Backup source files
+FaceDetection/face_backup.py
+Video Compresser/main_backup.py
